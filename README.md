@@ -75,7 +75,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://github.com/HuNtr99/nexusstore-ecommerce">NexusStore E-Commerce</a></h3>
-      <p>Full-stack Java e-commerce system architected using Gang of Four (GoF) design patterns (Factory, Strategy, Observer) with SQLite persistence and built-in HTTP server.</p>
+      <p>Four-person university project: a Java online store using the Factory, Strategy and Observer patterns, with SQLite and a built-in HTTP server. I built the Strategy-based payment system.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/Design%20Patterns-Factory%20%7C%20Strategy%20%7C%20Observer-orange?style=flat-square"/>
@@ -95,7 +95,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📦 <a href="https://github.com/HuNtr99/erp-inventory-order-api">ERP Inventory & Order API</a></h3>
-      <p>Scalable REST API for enterprise inventory management and multi-item sales orders with atomic stock decrement and relational Supabase PostgreSQL integration.</p>
+      <p>REST API for inventory and multi-item sales orders, with stock checks, input validation and tests, on Supabase PostgreSQL.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
@@ -104,10 +104,10 @@
     </td>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/HuNtr99/algorithms-and-data-structures">Algorithms & Benchmarks</a></h3>
-      <p>High-performance C++ implementations of Radix Sort (with bucket distribution step visualizer), Heap Sort, Hash Table search benchmarks, and synthetic dataset generators.</p>
+      <p>Group project in C++: radix sort with a pass-by-pass view, and hash table search benchmarks.</p>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Algorithms-Radix%20%7C%20Heap%20Sort-purple?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Algorithms-Radix%20Sort%20%7C%20Hashing-purple?style=flat-square"/>
         <img src="https://img.shields.io/badge/Benchmarking-Empirical-success?style=flat-square"/>
       </p>
     </td>
