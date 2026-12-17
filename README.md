@@ -1,15 +1,15 @@
 # Hi there, I'm Abdullah Mohamed Ahmed 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D26A&center=true&vCenter=true&width=600&lines=Software+Engineer;Java+%7C+C%2FC%2B%2B+%7C+Node.js;Systems+Programming+%26+Distributed+Apps;GoF+Design+Patterns+%26+Clean+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D26A&center=true&vCenter=true&width=600&lines=Final-Year+CS+Student;Java+%7C+C%2FC%2B%2B+%7C+Node.js;Systems+Programming+%26+Distributed+Apps;GoF+Design+Patterns+%26+Clean+Architecture" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <b>Computer Science Graduate & Software Engineer</b> specializing in software architecture, developing software, devops, concurrent systems, and performant backend services.
+  <b>Final-Year Computer Science Student</b> at Multimedia University, specializing in software engineering, backend services and concurrent systems.
 </p>
 
 <p align="center">
-  <a href="mailto:abdullah.m.ahemd@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:abdullah.m.ahmed@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/HuNtr99"><img src="https://img.shields.io/badge/GitHub-HuNtr99-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://img.shields.io/badge/Focus-High--Performance%20Software-007ACC?style=flat-square" alt="Focus"/>
 </p>
@@ -84,7 +84,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/HuNtr99/multiprocess-multiplayer-game">Concurrent Multiplayer Game</a></h3>
-      <p>3-player networked Dots-and-Boxes in C demonstrating low-level operating system concepts: POSIX Shared Memory (<code>mmap</code>), Semaphores, Mutexes, and TCP/IP sockets.</p>
+      <p>Team project: 3-player networked Dots-and-Boxes in C demonstrating low-level operating system concepts: POSIX Shared Memory (<code>mmap</code>), Semaphores, Mutexes, and TCP/IP sockets.</p>
       <p>
         <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
         <img src="https://img.shields.io/badge/Sockets-TCP%2FIP-blue?style=flat-square"/>
@@ -104,10 +104,10 @@
     </td>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/HuNtr99/algorithms-and-data-structures">Algorithms & Benchmarks</a></h3>
-      <p>Group project in C++: radix sort with a pass-by-pass view, and hash table search benchmarks.</p>
+      <p>Group project in C++: heap sort and radix sort with step-by-step views, and hash table search benchmarks. I wrote the heap sort.</p>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Algorithms-Radix%20Sort%20%7C%20Hashing-purple?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Algorithms-Heap%20%7C%20Radix%20%7C%20Hashing-purple?style=flat-square"/>
         <img src="https://img.shields.io/badge/Benchmarking-Empirical-success?style=flat-square"/>
       </p>
     </td>
@@ -115,7 +115,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>♻️ <a href="https://github.com/HuNtr99/smart-waste-management-system">Smart Waste Management</a></h3>
-      <p>Desktop waste collection and recycling system with role-based dashboards (Resident, Collector, Admin), reward point tracking, and SQLite DAO architecture.</p>
+      <p>Four-person project: desktop waste collection and recycling system with role-based dashboards (Resident, Collector, Admin), reward point tracking, and SQLite DAO architecture.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/Java%20Swing-GUI-blue?style=flat-square"/>
@@ -124,7 +124,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🅿️ <a href="https://github.com/HuNtr99/smart-parking-lot-system">Smart Parking Lot System</a></h3>
-      <p>Java Swing parking management system implementing OOAD Strategy pattern for dynamic fine calculations, ticket generation, and automated spot allocation.</p>
+      <p>Five-person project: Java Swing parking management system implementing OOAD Strategy pattern for dynamic fine calculations, ticket generation, and automated spot allocation.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/OOAD-Strategy%20Pattern-orange?style=flat-square"/>
@@ -135,7 +135,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/HuNtr99/seminar-management-system">Seminar Management System</a></h3>
-      <p>Postgraduate research symposium portal in Java Swing with multi-role dashboards (Student, Evaluator, Coordinator), scoring rubrics, and UML architecture.</p>
+      <p>Five-person project: postgraduate research seminar portal in Java Swing with multi-role dashboards (Student, Evaluator, Coordinator), scoring rubrics, and UML architecture.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/OOAD-UML%20Architecture-purple?style=flat-square"/>
