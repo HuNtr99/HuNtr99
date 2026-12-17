@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:abdullah.m.ahmed@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:xzrom5o@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/HuNtr99"><img src="https://img.shields.io/badge/GitHub-HuNtr99-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://img.shields.io/badge/Focus-High--Performance%20Software-007ACC?style=flat-square" alt="Focus"/>
 </p>
